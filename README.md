@@ -2,7 +2,7 @@
 
 Scroll-driven site showcasing the 2026 milestones on the Shell account (WPP MAP Enterprise Solutions).
 
-**Version:** final, 4 Dec 2026 (built from working version `1796415082-3c54`).
+**Version:** 7 Dec 2026 (built from working version `1796652610-5d30`): new hero welcome read line by line, "The number that matters most" removed, project names above the headlines, Movable Ink click-to-open, faster logo switch.
 
 ## Preview
 
@@ -16,14 +16,13 @@ Best viewed on desktop at 1000 px wide or more.
 
 | Path | Contents |
 | --- | --- |
-| `index.html` | The site (encrypted with StatiCrypt) |
-| `img/` | Images, hero video, trophy frames, icons |
-| `fonts/` | Shell fonts and Inter |
+| `index.html` | The whole site in one file (encrypted with StatiCrypt): images, hero video, Shell fonts, Inter and the export libraries are all inside it, so it also opens offline from a download on any device |
 | `.password-screen/template.html` | The password screen design (StatiCrypt template) |
 | `robots.txt`, `.nojekyll` | Keeps search engines out; serves the folder as-is |
 
 ## Notes
 
-- Only `index.html` is encrypted. Images, fonts and video are public to anyone who knows their exact address.
-- The Export button (slides / PDF / images) loads two libraries from cdn.jsdelivr.net when pressed; everything else is self-contained.
-- To update: encrypt the new unprotected `index.html` with `npx staticrypt index.html -p "<password>" --short --remember 30 -t .password-screen/template.html`, replace `index.html` (and `img/`, `fonts/` if they changed) and push to `main`.
+- Everything is inside the encrypted `index.html`, so no image, font or video is reachable without the password.
+- Nothing loads from other sites, including the Export button's two libraries (embedded).
+- The file is about 30 MB, so the first load takes a moment on slow connections.
+- To update: build the self-contained HTML, encrypt it with `npx staticrypt index.html -p "<password>" --short --remember 30 -t .password-screen/template.html`, replace `index.html` and push to `main`.
