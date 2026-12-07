@@ -2,7 +2,7 @@
 
 Scroll-driven site showcasing the 2026 milestones on the Shell account (WPP MAP Enterprise Solutions).
 
-**Version:** 7 Dec 2026 (built from working version `1796655651-7d3a`): Shell favicon; export can be cancelled at any moment; new hero welcome read line by line, "The number that matters most" removed, project names above the headlines, Movable Ink click-to-open, faster logo switch.
+**Version:** 7 Dec 2026 (built from working version `1796656214-c8ad`): birthday notification in the Communications tile; Shell favicon; export can be cancelled at any moment; new hero welcome read line by line, "The number that matters most" removed, project names above the headlines, Movable Ink click-to-open, faster logo switch.
 
 ## Preview
 
