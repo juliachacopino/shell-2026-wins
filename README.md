@@ -8,7 +8,7 @@ Scroll-driven site showcasing the 2026 milestones on the Shell account (WPP MAP 
 
 The site is published with GitHub Pages from the `main` branch. Open the Pages link shown in the repo's **About** panel (or *Settings → Pages*).
 
-The page is password-protected (StatiCrypt) with the same password screen as the Netlify version (black/light "Enter password" page with a lock icon). The site unlocks in the browser and stays unlocked on that device for 30 days. Ask Julia for the password.
+The page is password-protected (StatiCrypt) with the same password screen as the Netlify version (light "Enter password" page with a lock icon). The site unlocks in the browser and stays unlocked on that device for 30 days. Ask Julia for the password.
 
 Best viewed on desktop at 1000 px wide or more.
 
